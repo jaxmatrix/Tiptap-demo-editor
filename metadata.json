@@ -1,0 +1,5 @@
+{
+  "name": "Smart Cite Editor",
+  "description": "A rich text editor with Markdown support, floating menus, and intelligent citation badges that resolve references visually.",
+  "requestFramePermissions": []
+}
